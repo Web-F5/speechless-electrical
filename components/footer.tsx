@@ -173,9 +173,17 @@ export default function Footer() {
         className="border-t px-4 md:px-8 py-5"
         style={{ borderColor: 'rgba(255,255,255,0.08)' }}
       >
-        <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-xs" style={{ color: '#5a5b78' }}>
-          <p>&copy; {new Date().getFullYear()} Speechless Electrical. All rights reserved.</p>
-          <p>Licensed Electrical Contractor · Victoria, Australia · Rec No. 35659</p>
+        <div className="max-w-7xl mx-auto flex flex-col items-center gap-2 text-xs" style={{ color: '#5a5b78' }}>
+          <p>
+            Website design, development and SEO by{' '}
+            <a href="http://webf5.com.au" target="_blank" rel="noopener noreferrer" className="hover:underline" style={{ color: '#9899b0' }}>
+              Web F5
+            </a>
+          </p>
+          <div className="flex flex-col sm:flex-row items-center justify-between gap-2 w-full">
+            <p>&copy; {new Date().getFullYear()} Speechless Electrical. All rights reserved.</p>
+            <p>Licensed Electrical Contractor · Victoria, Australia · Rec No. 35659</p>
+          </div>
         </div>
       </div>
     </footer>
