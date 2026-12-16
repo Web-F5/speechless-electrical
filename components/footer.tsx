@@ -176,7 +176,7 @@ export default function Footer() {
         <div className="max-w-7xl mx-auto flex flex-col items-center gap-2 text-xs" style={{ color: '#5a5b78' }}>
           <p>
             Website design, development and SEO by{' '}
-            <a href="http://webf5.com.au" target="_blank" rel="noopener noreferrer" className="hover:underline" style={{ color: '#9899b0' }}>
+            <a href="https://webf5.com.au" target="_blank" rel="noopener noreferrer" className="hover:underline" style={{ color: '#9899b0' }}>
               Web F5
             </a>
           </p>
